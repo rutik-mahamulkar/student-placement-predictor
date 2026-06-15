@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+backend/venv/
+venv/
+env/
+
+# Environment variables
+backend/.env
+
+# Database
+backend/placement.db
+backend/*.db
+
+# ML model (large file)
+backend/ml/model.pkl
+backend/ml/model_meta.json
+backend/ml/placement_data.csv
+
+# Uploaded resumes
+backend/uploads/
+
+# Node
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Kiro
+.kiro/
